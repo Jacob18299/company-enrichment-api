@@ -88,6 +88,12 @@ pip3 install -r requirements.txt
   the trade-off for keeping it free and private.
 - Easy things to add next: a second source besides Wikipedia, an API key so
   only approved callers can use it, or caching so repeated lookups are instant.
+- The brief is written by an AI model, which can occasionally add details
+  that weren't in the Wikipedia source or state things with more confidence
+  than the source supports (a limitation known as "hallucination"). Treat the
+  brief as a fast first draft, not a verified fact sheet — the `source_url` is
+  included so any claim can be checked. Smaller models do this a little more
+  often; a larger model (a one-line change) reduces it.
 
 ## License
 
